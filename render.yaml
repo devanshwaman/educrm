@@ -1,0 +1,11 @@
+# Public DEMO deployment only (synthetic data). Real student data belongs on the office server.
+services:
+  - type: web
+    name: educrm-demo
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js --demo
+    envVars:
+      - key: NODE_VERSION
+        value: "22.14.0"

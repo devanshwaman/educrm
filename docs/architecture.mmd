@@ -1,0 +1,18 @@
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#e3f2f1','primaryBorderColor':'#0f6e6a','primaryTextColor':'#14212b','lineColor':'#5b6b78','clusterBkg':'#f4f7f8','clusterBorder':'#b8c6cc','fontSize':'18px'},'flowchart':{'nodeSpacing':45,'rankSpacing':70}}}%%
+flowchart LR
+  D["Office PCs<br/>approved device,<br/>signed requests,<br/>two-step sign-in"]
+  subgraph Server["One office server"]
+    G["Access gate<br/>subnet, device,<br/>session, role"]
+    C["CRM core<br/>identity, allocation,<br/>pipeline"]
+    W["Channel gateway<br/>consent, contact filter,<br/>egress log"]
+    DB[("SQLite<br/>encrypted fields,<br/>hash-chained audit")]
+  end
+  P["WhatsApp, SMS,<br/>email, telephony"]
+  S["Student<br/>form, chat, video"]
+  D --> G --> C
+  C --> DB
+  C --> W
+  W <-->|only route out| P
+  P <--> S
+  S -->|public pages only| W
+  D <-.->|video, peer to peer| S

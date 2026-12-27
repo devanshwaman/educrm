@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduCRM demo: student and CRM</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="split">
+  <header><strong>EduCRM</strong> <span>Send something on the student’s phone and watch it reach one timeline in the office.</span></header>
+  <div class="split-grid">
+    <section><h2>Student’s phone (outside the office)</h2><iframe src="/student" title="Student side" allow="camera; microphone"></iframe></section>
+    <section><h2>Counsellor’s PC (inside the office)</h2><div class="fit"><iframe id="crm" src="/" title="CRM" allow="camera; microphone"></iframe></div></section>
+  </div>
+  <script src="/demo.js"></script>
+</body>
+</html>

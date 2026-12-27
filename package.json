@@ -1,0 +1,12 @@
+{
+  "name": "educrm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Office-bound admissions CRM with one gateway for every channel",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node --test test/*.test.js"
+  }
+}
