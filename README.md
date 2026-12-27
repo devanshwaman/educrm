@@ -1,8 +1,7 @@
 # EduCRM
 
 An admissions CRM where student data stays in the office and every channel lands on one timeline.
-Built for the NOVA '26 AI Hackathon (IIM Bangalore), problem statement by TAWG Creatology.
-
+Built for the NOVA '26 AI Hackathon (IIM Bangalore).
 ## Run it (2 minutes, no packages to install)
 
 Needs Node.js 22.13 or newer.
